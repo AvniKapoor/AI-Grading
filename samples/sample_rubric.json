@@ -1,0 +1,14 @@
+{
+  "Q1": {
+    "rubric_text": "Award 2 marks for defining photosynthesis, 1 mark for identifying reactants and products, 1 mark for chlorophyll absorbing light, and 1 mark for clarity.",
+    "criteria_json": {
+      "criteria": [
+        { "name": "Definition", "marks": 2 },
+        { "name": "Reactants and products", "marks": 1 },
+        { "name": "Role of chlorophyll", "marks": 1 },
+        { "name": "Clarity", "marks": 1 }
+      ]
+    },
+    "total_marks": 5
+  }
+}

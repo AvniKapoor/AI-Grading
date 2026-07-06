@@ -1,0 +1,23 @@
+# secrets
+.env
+*.env
+
+# macOS
+.DS_Store
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node / frontend
+node_modules/
+dist/
+build/
+.next/
+
+# generated/output folders
+processed/
+reports/

@@ -1,0 +1,16 @@
+{
+  "model": "ydeepak2310/sarvam-30b-IQ2_M:latest",
+  "created_at": "2026-07-03T08:18:48.876157Z",
+  "message": {
+    "role": "assistant",
+    "content": "```json\n{\n  \"transcribed_text\": \"Cycloalkenes (double bond) and Cycloalkynes\\n(triple bond).\\nGeneral formula = CnH2n-2 [cycloalkenes] (similar\\nto alkyne)\\nCnH2n-4 [cycloalkynes]\\nStructure of Benzene:\\nFormula: C6H6\\nContains alternate double bonds\\nH - C ≡ C - H\\nH - C = C - H\\nH - C = C - H\\nH - C - C - H\\nH - C - C - H\\nH - C - C - H\\nStructure of Cyclohexene:\\nFormula: C6H10\\nContains only one double bond.\\nH - C ≡ C - H\\nH - C = C - H\\nH - C - C - H\\nH - C - C - H\\nTrick to calculate Covalent Bonds:\\nAlkanes → no. of C + no. of H - 1\\nEq: Butane (C4H10) ⇒ 4+10-1 = 13\"\n}\n```"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 31718313166,
+  "load_duration": 5500098666,
+  "prompt_eval_count": 2340,
+  "prompt_eval_duration": 14129522000,
+  "eval_count": 250,
+  "eval_duration": 12052532000
+}

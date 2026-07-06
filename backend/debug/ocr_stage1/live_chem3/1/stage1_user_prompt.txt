@@ -1,0 +1,1 @@
+Language hint: English. Read every visible handwritten and printed word on this page. Return JSON only with transcribed_text.

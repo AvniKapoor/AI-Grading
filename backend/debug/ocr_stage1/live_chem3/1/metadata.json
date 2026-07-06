@@ -1,0 +1,20 @@
+{
+  "run_id": "live_chem3",
+  "correlation_id": null,
+  "filename": "chem3.webp",
+  "page_number": 1,
+  "model": "ydeepak2310/sarvam-30b-IQ2_M:latest",
+  "image_path": "/Users/chronosphere/Downloads/chem3.webp",
+  "resized_image_path": "/Users/chronosphere/Downloads/chem3_resized.jpg",
+  "image_width": 1043,
+  "image_height": 1579,
+  "prompt_length": 3981,
+  "response_length": 587,
+  "done_reason": "stop",
+  "eval_count": 250,
+  "total_duration": 31718313166,
+  "timestamp": "2026-07-03T08:19:01.386514+00:00",
+  "chemistry_structure_debug_detected": true,
+  "chemistry_structure_lost_in_postprocessing": false,
+  "chemistry_structure_flattened_by_model": false
+}

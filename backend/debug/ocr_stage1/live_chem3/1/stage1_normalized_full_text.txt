@@ -1,0 +1,24 @@
+Cycloalkenes (double bond) and Cycloalkynes
+(triple bond).
+General formula = CnH2n-2 [cycloalkenes] (similar
+to alkyne)
+CnH2n-4 [cycloalkynes]
+Structure of Benzene:
+Formula: C6H6
+Contains alternate double bonds
+H - C ≡ C - H
+H - C = C - H
+H - C = C - H
+H - C - C - H
+H - C - C - H
+H - C - C - H
+Structure of Cyclohexene:
+Formula: C6H10
+Contains only one double bond.
+H - C ≡ C - H
+H - C = C - H
+H - C - C - H
+H - C - C - H
+Trick to calculate Covalent Bonds:
+Alkanes → no. of C + no. of H - 1
+Eq: Butane (C4H10) ⇒ 4+10-1 = 13

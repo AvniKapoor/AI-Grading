@@ -1,0 +1,410 @@
+{
+  "page": 1,
+  "full_text": "Cycloalkenes (double bond) and Cycloalkynes\n(triple bond).\nGeneral formula = CnH2n-2 [cycloalkenes] (similar\nto alkyne)\nCnH2n-4 [cycloalkynes]\nStructure of Benzene:\nFormula: C6H6\nContains alternate double bonds\nH - C ≡ C - H\nH - C = C - H\nH - C = C - H\nH - C - C - H\nH - C - C - H\nH - C - C - H\nStructure of Cyclohexene:\nFormula: C6H10\nContains only one double bond.\nH - C ≡ C - H\nH - C = C - H\nH - C - C - H\nH - C - C - H\nTrick to calculate Covalent Bonds:\nAlkanes → no. of C + no. of H - 1\nEq: Butane (C4H10) ⇒ 4+10-1 = 13",
+  "page_has_diagram": false,
+  "structured_json": {
+    "document_type": "Chemistry Notes",
+    "subject": "Chemistry",
+    "full_text": "Cycloalkenes (double bond) and Cycloalkynes\n(triple bond).\nGeneral formula = CnH2n-2 [cycloalkenes] (similar\nto alkyne)\nCnH2n-4 [cycloalkynes]\nStructure of Benzene:\nFormula: C6H6\nContains alternate double bonds\nH - C ≡ C - H\nH - C = C - H\nH - C = C - H\nH - C - C - H\nH - C - C - H\nH - C - C - H\nStructure of Cyclohexene:\nFormula: C6H10\nContains only one double bond.\nH - C ≡ C - H\nH - C = C - H\nH - C - C - H\nH - C - C - H\nTrick to calculate Covalent Bonds:\nAlkanes → no. of C + no. of H - 1\nEq: Butane (C4H10) ⇒ 4+10-1 = 13",
+    "reading_order_confidence": 0.9,
+    "ocr_confidence": 0.85,
+    "page_has_diagram": false,
+    "blocks": [
+      {
+        "block_id": "b1",
+        "type": "title",
+        "text": "Cycloalkenes (double bond) and Cycloalkynes",
+        "order": 1,
+        "confidence": 0.85
+      },
+      {
+        "block_id": "b2",
+        "type": "paragraph",
+        "text": "(triple bond).",
+        "order": 2,
+        "confidence": 0.85
+      },
+      {
+        "block_id": "b3",
+        "type": "equation",
+        "text": "General formula = CnH2n-2 [cycloalkenes] (similar",
+        "order": 3,
+        "confidence": 0.85
+      },
+      {
+        "block_id": "b4",
+        "type": "paragraph",
+        "text": "to alkyne)",
+        "order": 4,
+        "confidence": 0.85
+      },
+      {
+        "block_id": "b5",
+        "type": "paragraph",
+        "text": "CnH2n-4 [cycloalkynes]",
+        "order": 5,
+        "confidence": 0.85
+      },
+      {
+        "block_id": "b6",
+        "type": "heading",
+        "text": "Structure of Benzene:",
+        "order": 6,
+        "confidence": 0.85
+      },
+      {
+        "block_id": "b7",
+        "type": "paragraph",
+        "text": "Formula: C6H6",
+        "order": 7,
+        "confidence": 0.85
+      },
+      {
+        "block_id": "b8",
+        "type": "paragraph",
+        "text": "Contains alternate double bonds",
+        "order": 8,
+        "confidence": 0.85
+      },
+      {
+        "block_id": "b9",
+        "type": "paragraph",
+        "text": "H - C ≡ C - H",
+        "order": 9,
+        "confidence": 0.85
+      },
+      {
+        "block_id": "b10",
+        "type": "paragraph",
+        "text": "H - C = C - H",
+        "order": 10,
+        "confidence": 0.85
+      },
+      {
+        "block_id": "b11",
+        "type": "paragraph",
+        "text": "H - C = C - H",
+        "order": 11,
+        "confidence": 0.85
+      },
+      {
+        "block_id": "b12",
+        "type": "paragraph",
+        "text": "H - C - C - H",
+        "order": 12,
+        "confidence": 0.85
+      },
+      {
+        "block_id": "b13",
+        "type": "paragraph",
+        "text": "H - C - C - H",
+        "order": 13,
+        "confidence": 0.85
+      },
+      {
+        "block_id": "b14",
+        "type": "paragraph",
+        "text": "H - C - C - H",
+        "order": 14,
+        "confidence": 0.85
+      },
+      {
+        "block_id": "b15",
+        "type": "heading",
+        "text": "Structure of Cyclohexene:",
+        "order": 15,
+        "confidence": 0.85
+      },
+      {
+        "block_id": "b16",
+        "type": "paragraph",
+        "text": "Formula: C6H10",
+        "order": 16,
+        "confidence": 0.85
+      },
+      {
+        "block_id": "b17",
+        "type": "paragraph",
+        "text": "Contains only one double bond.",
+        "order": 17,
+        "confidence": 0.85
+      },
+      {
+        "block_id": "b18",
+        "type": "paragraph",
+        "text": "H - C ≡ C - H",
+        "order": 18,
+        "confidence": 0.85
+      },
+      {
+        "block_id": "b19",
+        "type": "paragraph",
+        "text": "H - C = C - H",
+        "order": 19,
+        "confidence": 0.85
+      },
+      {
+        "block_id": "b20",
+        "type": "paragraph",
+        "text": "H - C - C - H",
+        "order": 20,
+        "confidence": 0.85
+      },
+      {
+        "block_id": "b21",
+        "type": "paragraph",
+        "text": "H - C - C - H",
+        "order": 21,
+        "confidence": 0.85
+      },
+      {
+        "block_id": "b22",
+        "type": "paragraph",
+        "text": "Trick to calculate Covalent Bonds:",
+        "order": 22,
+        "confidence": 0.85
+      },
+      {
+        "block_id": "b23",
+        "type": "chemical_equation",
+        "text": "Alkanes → no. of C + no. of H - 1",
+        "order": 23,
+        "confidence": 0.85
+      },
+      {
+        "block_id": "b24",
+        "type": "equation",
+        "text": "Eq: Butane (C4H10) ⇒ 4+10-1 = 13",
+        "order": 24,
+        "confidence": 0.85
+      }
+    ],
+    "structured_json": {
+      "headings": [
+        {
+          "text": "Cycloalkenes (double bond) and Cycloalkynes"
+        },
+        {
+          "text": "General formula"
+        },
+        {
+          "text": "Structure of Benzene:"
+        },
+        {
+          "text": "Structure of Cyclohexene:"
+        },
+        {
+          "text": "Trick to calculate Covalent Bonds"
+        }
+      ],
+      "questions": [],
+      "answers": []
+    },
+    "headings": [
+      {
+        "text": "Cycloalkenes (double bond) and Cycloalkynes"
+      },
+      {
+        "text": "General formula"
+      },
+      {
+        "text": "Structure of Benzene:"
+      },
+      {
+        "text": "Structure of Cyclohexene:"
+      },
+      {
+        "text": "Trick to calculate Covalent Bonds"
+      }
+    ],
+    "questions": [],
+    "answers": [],
+    "equations": [
+      {
+        "text": "General formula = CnH2n-2 [cycloalkenes] (similar"
+      },
+      {
+        "text": "H - C = C - H"
+      },
+      {
+        "text": "Eq: Butane (C4H10) ⇒ 4+10-1 = 13"
+      }
+    ],
+    "chemical_equations": [
+      {
+        "text": "Alkanes → no. of C + no. of H - 1"
+      }
+    ],
+    "scientific_notation": [],
+    "diagrams": [],
+    "diagram_labels": [],
+    "tables": [],
+    "captions": [],
+    "crop_regions": [],
+    "diagram_present": false,
+    "extraction_warnings": [
+      "chemistry_structure_may_be_flattened"
+    ],
+    "evaluation_metrics": {
+      "text_coverage": 1.0,
+      "reading_order_quality": 0.9,
+      "layout_quality": 1.0,
+      "diagram_quality": null,
+      "equation_quality": 0.85,
+      "structure_quality": 0.3,
+      "needs_teacher_review": true
+    },
+    "chemistry_extraction": {
+      "document_type": "Chemistry Notes",
+      "subject": "Chemistry",
+      "topic": "Cycloalkenes (double bond) and Cycloalkynes",
+      "question_type": "Mixed",
+      "page_has_diagram": false,
+      "full_text": "Cycloalkenes (double bond) and Cycloalkynes\n(triple bond).\nGeneral formula = CnH2n-2 [cycloalkenes] (similar\nto alkyne)\nCnH2n-4 [cycloalkynes]\nStructure of Benzene:\nFormula: C6H6\nContains alternate double bonds\nH - C ≡ C - H\nH - C = C - H\nH - C = C - H\nH - C - C - H\nH - C - C - H\nH - C - C - H\nStructure of Cyclohexene:\nFormula: C6H10\nContains only one double bond.\nH - C ≡ C - H\nH - C = C - H\nH - C - C - H\nH - C - C - H\nTrick to calculate Covalent Bonds:\nAlkanes → no. of C + no. of H - 1\nEq: Butane (C4H10) ⇒ 4+10-1 = 13",
+      "headings": [
+        {
+          "text": "Cycloalkenes (double bond) and Cycloalkynes"
+        },
+        {
+          "text": "General formula"
+        },
+        {
+          "text": "Structure of Benzene:"
+        },
+        {
+          "text": "Structure of Cyclohexene:"
+        },
+        {
+          "text": "Trick to calculate Covalent Bonds"
+        }
+      ],
+      "questions": [],
+      "answers": [],
+      "chemical_formulae": [
+        "CnH2n-2",
+        "CnH2n-4",
+        "C6H6",
+        "C6H10",
+        "C4H10"
+      ],
+      "chemical_equations": [],
+      "reaction_information": [],
+      "molecular_structures": [],
+      "numerical_steps": [
+        {
+          "step": "Eq: Butane (C4H10) ⇒ 4+10-1 = 13",
+          "order": 1,
+          "layout_uncertain": false
+        }
+      ],
+      "tables": [],
+      "graphs": [],
+      "ocr_confidence": 0.85,
+      "needs_teacher_review": true,
+      "warnings": [
+        "chemistry_structure_may_be_flattened"
+      ],
+      "header": {
+        "date": "",
+        "page": ""
+      },
+      "content": [
+        {
+          "section": "Cycloalkenes (double bond) and Cycloalkynes",
+          "points": [
+            "Cycloalkenes (double bond) and Cycloalkynes (triple bond)."
+          ]
+        },
+        {
+          "section": "General formula",
+          "formulas": [
+            {
+              "compound": "cycloalkenes",
+              "formula": "CnH2n-2"
+            },
+            {
+              "compound": "cycloalkynes",
+              "formula": "CnH2n-4"
+            }
+          ]
+        },
+        {
+          "section": "Structure of Benzene",
+          "properties": [
+            {
+              "property": "Bond Type",
+              "value": "Structure of Benzene:"
+            },
+            {
+              "property": "Formula",
+              "value": "C6H6"
+            },
+            {
+              "property": "Bond Type",
+              "value": "Contains alternate double bonds"
+            }
+          ]
+        },
+        {
+          "section": "Structure of Cyclohexene",
+          "properties": [
+            {
+              "property": "Bond Type",
+              "value": "Structure of Cyclohexene:"
+            },
+            {
+              "property": "Formula",
+              "value": "C6H10"
+            },
+            {
+              "property": "Bond Type",
+              "value": "Contains only one double bond."
+            }
+          ]
+        },
+        {
+          "section": "Trick to calculate Covalent Bonds",
+          "method": {
+            "compound_type": "Alkanes",
+            "formula": "no. of C + no. of H - 1",
+            "example": {
+              "compound": "Butane",
+              "molecular_formula": "C4H10",
+              "calculation": "4+10-1 = 13"
+            }
+          }
+        }
+      ]
+    },
+    "student_answers": [
+      {
+        "topic": "Types of Cycloalkenes and Alkynes",
+        "normalized_text": "Cycloalkenes have a double bond, while cycloalkynes have a triple bond. The general formula for both is CnH2n-2 for cycloalkenes (similar to alkyne) and CnH2n-4 for cycloalkynes.",
+        "chemical_formulas": [],
+        "diagram_description": "None",
+        "calculations": "None"
+      },
+      {
+        "topic": "Structure of Benzene",
+        "normalized_text": "Benzene has a formula of C6H6 and contains alternate double bonds. The structure is as follows: H - C ≡ C - H, H - C = C - H, H - C = C - H, H - C - C - H, H - C - C - H, H - C - C - H.",
+        "chemical_formulas": [],
+        "diagram_description": "None",
+        "calculations": "None"
+      },
+      {
+        "topic": "Structure of Cyclohexene",
+        "normalized_text": "Cyclohexene has a formula of C6H10 and contains only one double bond. The structure is as follows: H - C ≡ C - H, H - C = C - H, H - C - C - H, H - C - C - H, H - C - C - H.",
+        "chemical_formulas": [],
+        "diagram_description": "None",
+        "calculations": "None"
+      },
+      {
+        "topic": "Calculating Covalent Bonds in Alkanes",
+        "normalized_text": "For alkanes, the number of covalent bonds is calculated by: no. of C + no. of H - 1. For example, for butane (C4H10), the calculation would be 4 + 10 - 1 = 13.",
+        "chemical_formulas": [],
+        "diagram_description": "None",
+        "calculations": "None"
+      }
+    ]
+  }
+}
